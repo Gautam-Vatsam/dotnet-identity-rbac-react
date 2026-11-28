@@ -1,0 +1,17 @@
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+node_modules/
+dist/
+coverage/
+TestResults/
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+local.settings.json
+secrets.json
+*.user
+*.suo
